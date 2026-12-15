@@ -1,0 +1,349 @@
+#print statements
+#print("i love riding bikes")
+
+
+#variable is a container for a value (string,integer,boolean,float)
+#integers dont need " "
+
+'''
+first_name = "bob"
+print(first_name)
+print(f"hello {first_name}") #f is used for format here and {} is called a place holder
+'''
+
+#typecasting : process of converting a variable of one type to another str(),int(),float(),bool()
+'''
+x = "100"
+y = int(x)
+print(y+50)
+'''
+
+#taking input
+'''
+name = input("enter name : ")
+print("hello", name)
+age = int(input("enter age : "))
+print("your age is ", age)
+'''
+
+#logical operators
+'''
+age = 23
+print(age >= 18 and age <= 60)
+'''
+
+#coding practice
+'''
+Exercise 1: Create variables for your name, age, and college. Print them.
+Exercise 2: Take two numbers as input and print their sum, difference, product, and division.
+Exercise 3: Take a number as input and print its square and cube.
+Exercise 4: Take a number and print its remainder when divided by 5.'''
+'''
+name = "sidd"
+age = "22"
+college = "christ university"
+print(name,age,college)
+
+num1 = int(input("enter no : "))
+num2 = int(input("enter no : "))
+print(num1 + num2)
+print(num1**2,num1**3)
+print(num1%5)
+'''
+
+#conditional statements
+#if,elif,else
+'''
+age = 20
+if age >= 18:
+    print("adult")
+elif age >= 13 and age < 18 :
+    print("teenager")
+else:
+    print("kid")
+'''
+
+#nested if - if statement inside another if statement
+'''
+age = 25 
+has_id = True
+
+if age >= 18 :
+    if has_id :
+        print("allowed entry")
+    else :
+        print("not allowed")
+else :
+    print("underage")
+'''
+
+#for loop
+'''
+for i in range(5):
+    print(i)
+
+num = 3 
+for i in range(1,11):
+    print(num*i)
+'''
+
+#while loop
+#for: Generally used when iterating over a sequence or known range.
+#while: Generally used when repetition depends on a condition.
+'''
+i = 1
+while i<=5 :
+    print(i)
+    i = i + 1
+'''
+
+#break and continue
+'''
+for i in range(1,5):
+    if i == 3 :
+        break
+    print(i)
+
+for i in range(1,10) :
+    if i == 3 :
+        continue
+    print(i)
+'''
+
+#coding practice
+'''
+Exercise 1: Take a number and check whether it is positive, negative or zero.
+
+Exercise 2: Take a number and check whether it is even or odd.
+
+Hint: Use % 2.
+
+Exercise 3: Print numbers from 1 to 100 using a for loop.
+
+Exercise 4: Print the multiplication table of a number entered by the user.
+
+Exercise 5: Find the sum of all numbers from 1 to N.
+
+Example: N = 5 → Output = 15.
+
+Exercise 6: Print all even numbers between 1 and 50.
+
+Exercise 7: Reverse a number using a while loop.
+
+Example: 1234 → 4321.
+'''
+'''
+num = int(input("enter number = "))
+if num == 0 :
+    print("zero")
+elif num > 0 :
+    print("positive")
+else :
+    print("negative")
+'''
+'''
+num = int(input("enter number = "))
+if num % 2 == 0 :
+    print("even")
+else : 
+    print("odd")
+'''
+'''
+for i in range (1,101) :
+    print(i)
+'''
+'''
+num = int(input("enter number = "))
+for i in range(1,11) :
+    print(num*i)
+'''
+'''
+n = int(input("enter number : "))
+total = 0 
+for i in range(1,n+1):
+    total += i
+print("sum",total)
+'''
+
+'''
+for i in range (1,51):
+    if i % 2 == 0 :
+        print(i)
+'''
+'''
+num = int(input("enter number = "))
+reverse = 0
+while num > 0 :
+    digit = num % 10                  #extracts the last diguit
+    reverse = reverse * 10 + digit 
+    num = num // 10                   #removes the last digit
+print(reverse)
+'''
+'''
+n = int(input("enter number = "))
+for i in range (1,n+1) :
+    if i % 3 == 0 and i % 5 == 0 :
+        print("fizzbuzz")
+    elif i % 3 == 0 :
+        print("fizz")
+    elif i % 5 == 0 :
+        print("buzz")
+    
+    else :
+        print(i)
+'''
+
+
+#Important string methods
+'''
+These are frequently used in coding problems.
+text = "hello python"
+print(text.upper())       # HELLO PYTHON
+print(text.lower())       # hello python
+print(text.capitalize())  # Hello python
+print(text.title())       # Hello Python
+print(text.replace("python", "world"))
+print(text.count("l"))    # 2
+print(text.find("python")) # 6
+
+More useful methods:
+text = " hello "
+print(text.strip())  # Removes surrounding spaces
+print(text.startswith(" he")) # True
+print(text.endswith(" "))     # True
+'''
+
+#Important list methods
+'''
+Learn these properly. You'll use them constantly.
+Method	Purpose
+append(x)	Adds an element at the end
+insert(i, x)	Inserts at an index
+remove(x)	Removes a particular value
+pop()	Removes and returns last element
+pop(i)	Removes element at index i
+sort()	Sorts the list
+reverse()	Reverses the list
+index(x)	Finds the index of a value
+count(x)	Counts occurrences
+len()	Returns number of elements
+'''
+
+#list : it stores multiple values in a single variable, lists are mutable
+'''
+numbers = [10, 20, 30, 40, 50]
+names = ["Ram", "Sam", "John"]
+mixed = [10, "Hello", 3.14, True]
+
+1. Accessing list elements
+numbers = [10, 20, 30, 40, 50]
+print(numbers[0])   # 10
+print(numbers[-1])  # 50
+print(numbers[1:4]) # [20, 30, 40]
+
+
+2. Updating list elements
+numbers = [10, 20, 30]
+numbers[0] = 100
+print(numbers)
+
+Output:
+[100, 20, 30]
+
+
+6. Finding the largest and smallest element
+numbers = [10, 50, 20, 5, 90]
+print(max(numbers))  # 90
+print(min(numbers))  # 5
+print(sum(numbers))  # 175
+print(len(numbers))  # 5
+'''
+
+
+#coding practice
+'''
+Strings
+1. Take a string and print its reverse.
+2. Check whether a string is a palindrome.
+Example: madam → Palindrome.
+3. Count the number of vowels in a string.
+4. Count how many times a particular character appears in a string.
+Lists
+5. Find the largest element in a list without using max().
+6. Find the sum of all elements in a list without using sum().
+7. Reverse a list without using reverse().
+8. Count how many even and odd numbers exist in a list.
+'''
+'''
+name ="siddhart"
+print(name[::-1])      #[::-1] is used for reverse string operation
+
+name = input("enter name = ")
+if name == name[::-1] :
+    print("yes palindrome")
+
+
+word = input("enter word = ")
+count = 0
+for ch in word :        #checks every single chracter in word
+    if ch.lower() in "aeiou" :
+        count += 1
+print(count)
+
+
+string = input("enter string = ")
+target = input("enter target = ")
+count = 0
+for ch in string :
+    if ch == target :
+        count += 1
+print(count)
+
+
+list = [10,12,23,45]
+largest = list[0]
+for num in list :    #checks every single num in list
+    if num > largest :
+        largest = num
+print(largest)
+
+numbers = [10,40,10]
+total = 0
+for num in numbers :
+    total+=num
+print(total)
+
+numbers = [1,2,3,4,5,6]
+even = 0
+odd = 0
+for num in numbers :
+    if num % 2 == 0 :
+        even+=1
+    else:
+        odd+=1
+print(even)
+print(odd)
+
+numbers = [10, 50, 20, 90, 30]
+largest = float('-inf')
+second_largest = float('-inf')
+for num in numbers:
+    if num > largest:
+        second_largest = largest
+        largest = num
+
+    elif num > second_largest and num != largest:
+        second_largest = num
+
+print("Second largest:", second_largest)
+
+
+s = ["h","e","l","l","o"]
+left = 0
+right = len(s)-1
+while left<right:
+    s[left],s[right]=s[right],s[left]
+    left+=1
+    right-=1
+print(s)
+'''
