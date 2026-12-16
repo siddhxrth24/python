@@ -347,3 +347,77 @@ while left<right:
     right-=1
 print(s)
 '''
+
+#tuples : it is similar to lists but here the elements are immutable
+# list - [] and tuples - () and set - {}
+
+'''
+numbers = (10, 20, 30, 40)
+
+print(numbers[0])  # 10
+print(numbers[-1]) # 40
+print(len(numbers)) # 4
+'''
+
+
+#set : a collection of unique elements, mutable, doesnt support indexing
+'''
+A = {1, 2, 3, 4}
+B = {3, 4, 5, 6}
+
+print(A.union(B))
+# {1, 2, 3, 4, 5, 6} #gets the unique elements
+
+print(A.intersection(B))
+# {3, 4} #gets elements common to both
+
+print(A.difference(B))
+# {1, 2} #Elements present in A but not B.
+
+print(A.symmetric_difference(B))
+# {1, 2, 5, 6} #Elements present in either set, but not both.
+'''
+
+
+
+#dictionaries : stores info in key value pairs {}
+'''
+student = {
+    "name": "John",
+    "age": 22,
+    "city": "Bangalore"
+}
+
+print(student["name"])
+print(student["age"])
+
+print(student.get("city"))
+print(student)
+
+student["age"] = 23                 #adding n updating values
+student["college"] = "ABC College"
+
+print(student)
+
+student.pop("city")    #removing
+print(student)
+
+for key, value in student.items(): #looping through dictionary
+    print(key, value)
+'''
+
+#coding practice
+
+#how many times each number occurs
+'''
+numbers = [1, 2, 2, 3, 3, 3, 4]
+frequency = {}
+for num in numbers :
+    if num in frequency :
+        frequency[num]+= 1
+    else :
+        frequency[num] = 1
+print(frequency)
+'''
+
+
