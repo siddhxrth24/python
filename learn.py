@@ -420,4 +420,91 @@ for num in numbers :
 print(frequency)
 '''
 
+#list comprehensions : shorter way of writing codes 
+'''
+#normal way -
+numbers = []
+for i in range(1, 6):
+    numbers.append(i)
+print(numbers)
 
+#list comprehension way - 
+numbers = [i for i in range(1, 6)]
+print(numbers)
+
+even = [i for i in range(1, 11) if i % 2 == 0]
+print(even)
+'''
+
+#coding practice 
+'''
+Exercise 1 — Tuple
+Create a tuple containing 5 numbers. 
+Print its first and last elements and count 
+how many times a particular number occurs.
+
+Exercise 2 — Set
+Given a list, remove all duplicate elements using a set.
+Example:
+numbers = [1, 2, 2, 3, 4, 4, 5]
+Expected: {1, 2, 3, 4, 5}
+
+Exercise 3 — Set operations
+Given two sets, find their:
+- Union
+- Intersection
+- Difference
+Exercise 4 — Dictionary
+
+Create a student dictionary containing name, age 
+and marks. Update the marks and add a college key.
+
+Exercise 5 — Frequency counting
+Count the frequency of every element in this list:
+numbers = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
+Expected:
+{1: 1, 2: 2, 3: 3, 4: 4}
+
+Exercise 6 — List comprehension
+Create a list containing squares of all even 
+numbers between 1 and 20 using list comprehension.
+'''
+'''
+numbers = (1,2,3,3,5)
+print(numbers[0],numbers[4])
+occurs = {}
+for num in numbers :
+    if num in occurs :
+        occurs[num]+=1
+    else :
+        occurs[num] = 1
+print(occurs)
+
+numbers = [1, 2, 2, 3, 4, 4, 5]
+answer = set(numbers)    #use set to remove duplicates from a list
+print(answer)
+
+student = {
+    "name" : "sidd",
+    "age" : 23 ,
+    "marks" : 100
+}
+print(student)
+student["marks"] = 99
+student["college"] = "christ"
+print(student)
+for key, value in student.items() : #better way of printing
+    print (key, value)
+
+numbers = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
+frequency = {}
+for num in numbers :
+    if num in frequency :
+        frequency[num] += 1
+    else :
+        frequency[num] = 1
+print(frequency)
+
+list = [i*i for i in range(1,20) if i %2 == 0]
+print(list)
+'''
