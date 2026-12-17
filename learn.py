@@ -508,3 +508,83 @@ print(frequency)
 list = [i*i for i in range(1,20) if i %2 == 0]
 print(list)
 '''
+#leetcode 217 : contains duplicate
+'''
+nums = [1,2,3,1]
+seen = set()
+for num in nums :
+    if num in seen :
+        print("true")
+        break
+    else :
+        seen.add(num)
+'''
+
+#Important distinction:
+'''
+- {1, 2, 3} creates a set.
+- {} creates an empty dictionary, NOT an empty set.
+- set() creates an empty set.
+- () creates an empty tuple.
+'''
+
+#functions : reusable block of code performs a particular task
+'''
+#Imagine you need to add two numbers multiple times. 
+# Instead of writing the same logic repeatedly, 
+# you create a function once and call it whenever needed.
+
+#normal way - 
+a = 10 
+b = 10
+print(a+b)
+
+#function - 
+def sum(a,b) :  #def is the keyword used to define a function
+    print(a+b)
+
+sum(10,5)
+sum(9,4)
+
+#Parameter: Variable defined in the function.
+#Argument: Actual value passed to the function.
+'''
+
+#Return vs Print
+
+#Using print():
+'''
+def add(a, b):    
+    print(a + b)
+result = add(10, 20)
+print(result)
+
+#Output:
+#30
+#None
+
+
+#Why None? Because the function printed the result but 
+# didn't return anything.
+
+#Using return:
+def add(a, b):    
+    return a + b
+result = add(10, 20)
+print(result)
+'''
+
+#Output:
+#30
+
+'''
+Remember:
+- print() displays something.
+- return gives a value back to the caller.
+'''
+def student(name, age):
+    print(name, age)
+
+student("John", 22)
+
+#types of function arguments - 
