@@ -582,9 +582,98 @@ Remember:
 - print() displays something.
 - return gives a value back to the caller.
 '''
-def student(name, age):
-    print(name, age)
 
-student("John", 22)
 
-#types of function arguments - 
+#types of function arguments - args and kwargs
+
+#scope - determines where a variable can be accessed
+'''
+#local variable - variable created inside a function
+def test():
+    x = 10
+    print(x)
+
+test()
+#global variable - variable created outside a function
+x = 100
+
+def test():
+    print(x)
+
+test()
+
+x = 10
+#Global keyword - Used when you want to modify a global 
+# variable inside a function.
+def change():
+    global x
+    x = 20
+
+change()
+print(x)
+'''
+#recursion - it is when a function calls 
+# itself to solve a smaller version of the same problem
+# recursion calls itself 
+#Every recursive function needs:
+#1. Base condition: Tells the function when to stop.
+#2. Recursive call: Calls the same function with a smaller or simpler input.
+'''
+def factorial(n):
+    if n == 0 or n == 1: # this is the base condition
+        return 1
+
+    return n * factorial(n - 1)
+
+print(factorial(5))
+'''
+'''Base condition (if n == 0 or n == 1:): The stopping rule.
+ Once n reaches 1 or 0, it returns 1 directly instead of 
+ calling factorial again.
+
+Recursive call (factorial(n - 1)): The function calling itself 
+with a smaller input (n - 1) so it moves toward that base condition.
+'''
+
+#lambda functions - A lambda is a small anonymous 
+# function (a function without a regular function name).
+
+#coding practice - 
+
+#Create a function that accepts two numbers and returns 
+# their multiplication.
+'''
+def product(a,b):
+    return a*b
+a = int(input("enter number = ")) #mention inputs outside function
+b = int(input("enter number = "))
+print(product(a,b))
+'''
+#Create a function that accepts a number and returns "Even" or "Odd".
+'''
+def check(n):
+    if n % 2 == 0 :
+        return "even"
+    else :
+        return "odd"
+n = int(input("enter number = "))
+print(check(n))
+'''
+#Write a recursive function to calculate the sum of numbers from 1 to N.
+'''
+def sum(n):
+   if n == 1 : #base condition
+      return 1
+   return n + sum(n-1) #recursive call
+n = int(input("enter number = "))
+print(sum(n))
+'''
+#Write a recursive function to calculate the factorial of a number.
+'''
+def factorialN(n):
+    if n == 0 or n == 1 :
+        return 1 
+    return n * factorialN(-1)
+n = int(input("enter number = "))
+print(factorialN(n))
+'''
