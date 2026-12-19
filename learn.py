@@ -677,3 +677,25 @@ def factorialN(n):
 n = int(input("enter number = "))
 print(factorialN(n))
 '''
+
+#OOP - programming approach where we organise the code using classes n objects
+#class : it is a blueprint used to create objects
+#object : actual instance created from a class
+
+class Car:               #car is the class
+    brand = "BMW"        #brand and color are the attributes
+    color = "Black"
+
+car1 = Car()             #car1 is the object 
+
+print(car1.brand)
+print(car1.color)
+
+#multiple objects fomr one class can be created 
+#what is the point whne boht the objects will be 
+# printing the same value therefore we got constructors
+
+car1 = Car()
+car2 = Car()
+
+#constructor
