@@ -681,7 +681,7 @@ print(factorialN(n))
 #OOP - programming approach where we organise the code using classes n objects
 #class : it is a blueprint used to create objects
 #object : actual instance created from a class
-
+'''
 class Car:               #car is the class
     brand = "BMW"        #brand and color are the attributes
     color = "Black"
@@ -697,5 +697,197 @@ print(car1.color)
 
 car1 = Car()
 car2 = Car()
+'''
+#constructor : initialises an objects attributes whne it is created
+#the __init__() constructor
+'''
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
 
-#constructor
+student1 = Student("John", 22)
+student2 = Student("Sam", 21)
+
+print(student1.name)
+print(student2.name)
+'''
+
+#methods : Methods are functions defined inside a class. 
+# They describe what an object can do.
+'''
+class Student:
+    def __init__(self, name):
+        self.name = name
+
+    def introduce(self):
+        print("Hello, my name is", self.name) #Notice that we call the method using the object:
+
+student1 = Student("John")
+
+student1.introduce()
+'''
+
+#Class variable: Shared by all objects of the class unless overridden.
+#Instance variable: Belongs to an individual object.
+
+'''
+class Student:
+    college = "ABC College"  # Class variable
+
+    def __init__(self, name):
+        self.name = name    # Instance variable
+
+s1 = Student("John")
+s2 = Student("Sam")
+
+print(s1.college)
+print(s2.college)
+
+print(s1.name)
+print(s2.name)
+'''
+#main pillars of oops
+#1 Inheritance allows one class to acquire properties and methods 
+# from another class.
+'''
+class Animal:              # Parent (base) class
+    def eat(self):         # Shared method available to all animals
+        print("Eating...")
+
+class Dog(Animal):         # Child class: inherits from Animal
+    def bark(self):        # Method specific to Dog
+        print("Barking...")
+
+dog = Dog()                # Creates one Dog instance
+
+dog.eat()                  # Found on Animal (inherited) -> "Eating..."
+dog.bark()                 # Found directly on Dog        -> "Barking..."
+'''
+
+#super() allows a child class to call methods from its parent class.
+'''
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+class Dog(Animal):
+    def __init__(self, name, breed):
+        super().__init__(name)
+        self.breed = breed
+
+dog = Dog("Tommy", "Labrador")
+
+print(dog.name)
+print(dog.breed)
+'''
+
+#Polymorphism means one interface, multiple forms.
+#Different classes can have methods with the same name but different implementations.
+'''
+class Dog:
+    def sound(self):
+        print("Bark")
+
+class Cat:
+    def sound(self):
+        print("Meow")
+
+dog = Dog()
+cat = Cat()
+
+dog.sound()
+cat.sound()
+'''
+
+#Another important concept is method overriding.
+#A child class can redefine a method inherited from its parent.
+'''
+class Animal:
+    def sound(self):
+        print("Animal sound")
+
+class Dog(Animal):
+    def sound(self):
+        print("Bark")
+
+dog = Dog()
+dog.sound()
+'''
+
+#Encapsulation means combining data and methods inside a class and controlling access to the data.
+#Python uses naming conventions to indicate different levels of access.
+'''
+class BankAccount:
+    def __init__(self):
+        self.name = "John"       # Public
+        self._balance = 5000     # Protected convention
+        self.__pin = 1234        # Name-mangled attribute
+'''
+'''
+- Public: Accessible normally.
+- Protected (_): Intended for internal use and subclasses by convention.
+- Private (__): Name-mangled by Python, making direct access less straightforward.
+'''
+'''
+class BankAccount:
+    def __init__(self, balance):
+        self.__balance = balance
+
+    def get_balance(self):
+        return self.__balance
+
+account = BankAccount(5000)
+
+print(account.get_balance())
+#We access the balance through a method rather than directly 
+# exposing the internal attribute.
+'''
+#Abstraction means hiding implementation details and exposing only the essential functionality.
+
+#ABC creates an abstract base class.
+#@abstractmethod defines a method that child classes must implement.
+#You cannot directly instantiate an abstract class while it has unimplemented abstract methods.
+'''
+from abc import ABC, abstractmethod
+
+class Animal(ABC):
+
+    @abstractmethod
+    def sound(self):
+        pass
+
+class Dog(Animal):
+    def sound(self):
+        print("Bark")
+
+dog = Dog()
+dog.sound()
+'''
+
+#Static method: A function inside a class that doesn't need 
+# access to the object or class itself.
+'''
+class Calculator:
+
+    @staticmethod
+    def add(a, b):
+        return a + b
+
+print(Calculator.add(10, 20))
+'''
+
+#Class method: A method 
+# that receives the class itself as its first argument (cls).
+'''
+class Student:
+    college = "ABC College"
+
+    @classmethod
+    def change_college(cls, name):
+        cls.college = name
+
+Student.change_college("XYZ College")
+
+print(Student.college)
+'''
