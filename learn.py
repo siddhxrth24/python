@@ -258,6 +258,19 @@ print(min(numbers))  # 5
 print(sum(numbers))  # 175
 print(len(numbers))  # 5
 '''
+'''
+#list activities
+numbers = [10, 20, 30, 40, 50]
+#accessing - 
+print(numbers[0])
+#updating
+numbers[0]=100
+#operations
+print(max(numbers))
+print(min(numbers))
+print(sum(numbers))
+print(len(numbers))
+'''
 
 
 #coding practice
@@ -891,3 +904,5 @@ Student.change_college("XYZ College")
 
 print(Student.college)
 '''
+
+#coding practice - 
