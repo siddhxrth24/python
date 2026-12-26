@@ -906,3 +906,34 @@ print(Student.college)
 '''
 
 #coding practice - 
+'''
+Exercise 1 — Create a class
+
+Create a Car class with:
+- Brand
+- Model
+- Year
+Create two objects and print their details.
+
+Exercise 2 — Methods
+
+Create a Calculator class with methods for addition, subtraction, multiplication and division.
+
+Exercise 3 — Inheritance
+
+Create a parent class Employee with name and salary.
+
+Create a child class Developer with an additional programming language attribute.
+
+Exercise 4 — Polymorphism
+
+Create Dog and Cat classes with a common method called sound(), but different outputs.
+
+Exercise 5 — Encapsulation
+
+Create a BankAccount class with a private balance. Add methods to deposit money, withdraw money and check the balance.
+
+Exercise 6 — Abstraction
+
+Create an abstract class Shape with an abstract method area(). Implement it in Rectangle and Circle.
+'''
