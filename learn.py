@@ -914,7 +914,21 @@ Create a Car class with:
 - Model
 - Year
 Create two objects and print their details.
+'''
+'''
+class Car:
+    def __init__(self, brand, model, year):
+        self.brand = brand
+        self.model = model
+        self.year = year
 
+car1 = Car("BMW", "M3", 2024)
+car2 = Car("Toyota", "Supra", 2023)
+
+print(car1.brand, car1.model, car1.year)
+print(car2.brand, car2.model, car2.year)
+'''
+'''
 Exercise 2 — Methods
 
 Create a Calculator class with methods for addition, subtraction, multiplication and division.
