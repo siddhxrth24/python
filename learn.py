@@ -122,7 +122,7 @@ Exercise 3: Print numbers from 1 to 100 using a for loop.
 
 Exercise 4: Print the multiplication table of a number entered by the user.
 
-Exercise 5: Find the sum of all numbers from 1 to N.
+Exercise 5: Find the sum of all numbers from 1 to N.(both total & every number also)
 
 Example: N = 5 → Output = 15.
 
@@ -933,21 +933,139 @@ Exercise 2 — Methods
 
 Create a Calculator class with methods for addition, subtraction, multiplication and division.
 
+'''
+'''
+class Calculator:
+    def add(self, a, b):
+        return a + b
+
+    def subtract(self, a, b):
+        return a - b
+
+    def multiply(self, a, b):
+        return a * b
+
+    def divide(self, a, b):
+        if b == 0:
+            raise ZeroDivisionError("Cannot divide by zero.")
+        return a / b
+
+
+calc = Calculator()
+print(calc.add(10, 5))       # 15
+print(calc.subtract(10, 5))  # 5
+print(calc.multiply(10, 5))  # 50
+print(calc.divide(10, 5))    # 2.0
+'''
+'''
 Exercise 3 — Inheritance
 
 Create a parent class Employee with name and salary.
 
 Create a child class Developer with an additional programming language attribute.
 
+'''
+'''
+class Employee:
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+
+class Developer(Employee):
+    def __init__(self, name, salary, language):
+        super().__init__(name, salary)
+        self.language = language
+
+
+dev = Developer("Aarav", 90000, "Python")
+print(dev.name, dev.salary, dev.language)  # Aarav 90000 Python
+'''
+'''
 Exercise 4 — Polymorphism
 
 Create Dog and Cat classes with a common method called sound(), but different outputs.
+'''
+'''
+class Dog:
+    def sound(self):
+        return "Woof"
+class Cat:
+    def sound(self):
+        return "Meow"
 
+animals = [Dog(), Cat()]
+for animal in animals:
+    print(animal.sound())  
+'''
+'''
 Exercise 5 — Encapsulation
 
 Create a BankAccount class with a private balance. Add methods to deposit money, withdraw money and check the balance.
+'''
+'''
+class BankAccount:
+    def __init__(self, initial_balance=0):
+        if initial_balance < 0:
+            raise ValueError("Initial balance cannot be negative.")
+        self.__balance = initial_balance
 
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("Deposit amount must be positive.")
+        self.__balance += amount
+
+    def withdraw(self, amount):
+        if amount <= 0:
+            raise ValueError("Withdrawal amount must be positive.")
+        if amount > self.__balance:
+            raise ValueError("Insufficient funds.")
+        self.__balance -= amount
+
+    def get_balance(self):
+        return self.__balance
+
+
+acct = BankAccount(500)
+acct.deposit(250)
+acct.withdraw(100)
+print(acct.get_balance())  # 650
+'''
+'''
 Exercise 6 — Abstraction
 
 Create an abstract class Shape with an abstract method area(). Implement it in Rectangle and Circle.
+'''
+'''
+from abc import ABC, abstractmethod
+import math
+
+
+class Shape(ABC):
+    @abstractmethod
+    def area(self):
+        pass
+
+
+class Rectangle(Shape):
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    def area(self):
+        return self.width * self.height
+
+
+class Circle(Shape):
+    def __init__(self, radius):
+        self.radius = radius
+
+    def area(self):
+        return math.pi * (self.radius ** 2)
+
+
+rect = Rectangle(4, 5)
+circle = Circle(3)
+print(rect.area())          # 20
+print(round(circle.area(), 2))  # 28.27
 '''
