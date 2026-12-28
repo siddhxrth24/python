@@ -1069,3 +1069,55 @@ circle = Circle(3)
 print(rect.area())          # 20
 print(round(circle.area(), 2))  # 28.27
 '''
+
+#Exception Handling : try, except, finally, else
+'''
+try:
+    num = int(input("Enter a number: "))
+
+except ValueError:
+    print("Invalid input")
+
+else:
+    print("You entered:", num)
+
+finally:
+    print("Done")
+'''
+
+#file handling : File handling allows Python to create, read, write and modify files.
+
+#modules : A module is simply a Python file containing reusable code.
+'''
+For example, create a file called math_operations.py:
+
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+Now create another file called main.py:
+
+import math_operations
+
+print(math_operations.add(10, 5))
+
+o/p - 15
+'''
+#package : A package is a collection of related Python modules organized in a directory.
+'''
+my_project/
+│
+├── main.py
+│
+└── utilities/
+    ├── __init__.py
+    ├── math_operations.py
+    └── string_operations.py
+'''
+
+#An iterator is an object that allows us to access elements one at a time.
+#They allow us to generate values one at a time instead of storing all values in memory.
+#A decorator is a function that modifies or extends the behaviour of another function without changing its original code.
+
