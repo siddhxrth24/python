@@ -1121,3 +1121,39 @@ my_project/
 #They allow us to generate values one at a time instead of storing all values in memory.
 #A decorator is a function that modifies or extends the behaviour of another function without changing its original code.
 
+#dsa with python
+
+#time complexity - Time complexity tells us how an algorithm's running time grows as the input size increases.
+# big O
+#Example 1: O(1) – Constant Time
+
+#numbers = [10, 20, 30, 40, 50]
+#print(numbers[0])
+
+#Regardless of whether the list contains 5 or 5 million elements, 
+# accessing the first element takes approximately constant time.
+
+'''
+Example 2: O(n) - Linear Time
+numbers = [10, 20, 30, 40, 50]
+
+for num in numbers:
+    print(num)
+
+If there are 5 elements, the loop runs 5 times.
+If there are 100 elements, it runs 100 times.
+'''
+'''
+Example 3: O(n²) – Quadratic Time
+numbers = [1, 2, 3, 4]
+
+for i in numbers:
+    for j in numbers:
+        print(i, j)
+
+For 4 elements, the inner operation runs 16 times.
+For 100 elements, it runs 10,000 times.
+'''
+'''
+
+'''
