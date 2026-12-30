@@ -1206,3 +1206,41 @@ Time complexity: O(log n)
 Important: Binary search requires sorted data.
 
 '''
+#coding practice - 
+
+#1. Find an element in a list using linear search.
+'''
+numbers = [10, 20, 30, 40, 50]
+target = 30
+for i in range(len(numbers)):
+    if numbers[i] == target :
+        print(i)
+        break
+else :
+    print("not found")
+'''
+
+#2. Implement binary search on a sorted list.
+
+numbers = [10, 20, 30, 40, 50, 60, 70]
+target = 40
+
+low = 0
+high = len(numbers) - 1
+found_index = -1
+
+while low <= high:
+    mid = (low + high) // 2
+
+    if numbers[mid] == target:
+        found_index = mid
+        break
+    elif numbers[mid] < target:
+        low = mid + 1
+    else:
+        high = mid - 1
+
+if found_index != -1:
+    print("Found at index:", found_index)
+else:
+    print("Not found")
