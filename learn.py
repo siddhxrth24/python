@@ -1221,7 +1221,7 @@ else :
 '''
 
 #2. Implement binary search on a sorted list.
-
+'''
 numbers = [10, 20, 30, 40, 50, 60, 70]
 target = 40
 
@@ -1244,3 +1244,6 @@ if found_index != -1:
     print("Found at index:", found_index)
 else:
     print("Not found")
+'''
+
+#3. Sort a list using bubble sort.
